@@ -30,6 +30,20 @@ Antes de realizar cualquier cambio, el agente debe consultar:
 4. `memory-bank/techContext.md`: contexto tecnológico y arquitectura propuesta.
 5. `memory-bank/progress.md`: avances, decisiones y tareas pendientes.
 
+Para ejercicios nuevos, consultar también:
+
+6. `docs/SPEC_DRIVEN_DEVELOPMENT.md`: metodología obligatoria para todos los hitos.
+7. `specs/`: especificaciones de ejercicios completados (como referencia).
+8. `utils/requirements/<ejercicio>/requirements.md`: requisitos del ejercicio actual.
+
+**Requisito Crítico:** Todo nuevo ejercicio DEBE contar con:
+- `utils/requirements/<ejercicio>/requirements.md` — Briefing completo
+- `specs/<ejercicio>/spec.md` — Especificación técnica
+- `specs/<ejercicio>/plan.md` — Plan de implementación
+- `specs/<ejercicio>/tasks.md` — Tareas verificables
+
+**ANTES de implementar código.** La especificación se escribe primero.
+
 También debe revisar las instrucciones aplicables en `.agents/rules/` y las habilidades disponibles en `.agents/skills/`.
 
 Si algún archivo no existe, debe comunicarlo y no inventar su contenido.
