@@ -5,24 +5,37 @@
 
 - Proyecto: TrackFlow — AI Engineering.
 - Academia: 4Geeks Academy.
-- Hito actual: Ingeniería impulsada por IA.
 - Repositorio: Agostina---Company-Choice.
-- Rama de trabajo: feature/agent-memory-bank.
-- Estado: En desarrollo.
+- Rama principal: main
+- Estado: Hitos 1 y 2 completados e integrados en main
 
-## 2. Objetivo del hito actual
+## 2. Hitos Completados
 
-Preparar el repositorio para trabajar con agentes de programación asistidos por Inteligencia Artificial.
+### Hito 1: Ingeniería de Agentes (Completado en main)
+**Merge:** `17a8320`
+**Estado:** ✅ Integrado en main
+**Documentación:** `specs/01-agent-infrastructure/`
 
-El hito incluye:
+Preparación del repositorio para trabajar con agentes de IA:
+- Banco de memoria del proyecto
+- Instrucciones generales para agentes (AGENTS.md)
+- Reglas de desarrollo específicas de TrackFlow
+- Habilidades reutilizables para agentes
 
-- Crear un banco de memoria del proyecto.
-- Definir instrucciones generales para agentes de IA.
-- Establecer reglas de desarrollo.
-- Crear una habilidad reutilizable para agentes.
-- Validar la estructura y documentación.
-- Registrar los cambios mediante Git.
-- Abrir una Pull Request hacia main.
+### Hito 2: Sitio Web Corporativo (Completado en main)
+**Merge:** `4b790b1`
+**Estado:** ✅ Integrado en main
+**Documentación:** `specs/02-website/`
+
+Sitio web corporativo B2B estático para TrackFlow:
+- Landing page (index.html)
+- Formulario comercial (application.html)
+- Validación en navegador (validation.js)
+- Estilos Tailwind CSS
+
+### Hito 3: Automatización de Tareas con TypeScript (Próximo)
+**Estado:** ⏳ Pendiente de requisitos
+**Documentación:** `specs/03-task-automation/` (a crear)
 
 ## 3. Trabajo completado
 
@@ -49,12 +62,23 @@ El hito incluye:
 - [x] Crear memory-bank/techContext.md.
 
 
-## 4. Trabajo en curso
+## 4. Trabajo en Curso
 
-- [ ] Ejecutar las validaciones finales del repositorio.
-- [ ] Revisar los cambios antes del commit final.
-- [ ] Actualizar la Pull Request existente con los últimos ajustes.
-- [ ] Entregar el enlace de la Pull Request en el campus de 4Geeks.
+### Reorganización Documental (Rama: docs/specs-and-documentation)
+- [x] Crear estructura de `specs/` para especificaciones
+- [x] Crear `utils/requirements/` para requisitos
+- [x] Documentar Hito 1 retrospectivamente
+- [x] Documentar Hito 2 retrospectivamente
+- [x] Crear metodología Spec-Driven Development
+- [x] Actualizar banco de memoria
+
+### Próximo Hito (Hito 3)
+- [ ] Leer requisitos de Hito 3
+- [ ] Aclaraciones en modo ASK
+- [ ] Generar spec.md
+- [ ] Generar plan.md
+- [ ] Generar tasks.md
+- [ ] Implementación
 
 ## 5. Infraestructura de agentes completada
 
