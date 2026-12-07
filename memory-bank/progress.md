@@ -197,3 +197,12 @@ Actualizar este documento cuando:
 - Se finalice un hito.
 
 Mantener las tareas completadas y pendientes claramente diferenciadas.
+
+## Hito 3 — Talent Pipeline Tracker (06/12/2026)
+
+- Implementación en uis/talent-pipeline-tracker/.
+- Requirements, briefing, spec, plan y tasks documentados.
+- TypeScript, ESLint y build de producción completados correctamente.
+- Conexión de lectura con la API verificada.
+- Herramientas de pruebas adicionales eliminadas para mantener el alcance original.
+- Pendiente: validación funcional completa de las operaciones de escritura en un entorno autorizado.
