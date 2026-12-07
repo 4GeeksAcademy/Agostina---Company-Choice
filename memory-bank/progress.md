@@ -33,9 +33,10 @@ Sitio web corporativo B2B estático para TrackFlow:
 - Validación en navegador (validation.js)
 - Estilos Tailwind CSS
 
-### Hito 3: Automatización de Tareas con TypeScript (Próximo)
-**Estado:** ⏳ Pendiente de requisitos
-**Documentación:** `specs/03-task-automation/` (a crear)
+### Hito 3: Automatización de Tareas con TypeScript (En curso)
+**Rama:** `feature/domain-models`
+**Estado:** Implementación, validaciones técnicas y auditoría de los 37 criterios completadas; sin acciones Git por la instrucción vigente.
+**Documentación:** `utils/requirements/03-task-automation/requirements.md` y `specs/03-task-automation/`
 
 ## 3. Trabajo completado
 
@@ -72,13 +73,15 @@ Sitio web corporativo B2B estático para TrackFlow:
 - [x] Crear metodología Spec-Driven Development
 - [x] Actualizar banco de memoria
 
-### Próximo Hito (Hito 3)
-- [ ] Leer requisitos de Hito 3
-- [ ] Aclaraciones en modo ASK
-- [ ] Generar spec.md
-- [ ] Generar plan.md
-- [ ] Generar tasks.md
-- [ ] Implementación
+### Hito 3: Automatización de Tareas
+- [x] Preservar el briefing oficial y crear requirements.md, spec.md, plan.md y tasks.md.
+- [x] Implementar cuatro entidades, tipos auxiliares y 19 funciones TypeScript.
+- [x] Añadir pruebas automatizadas con los datos oficiales y escenarios límite.
+- [x] Añadir demo HTML + Tailwind independiente en `packages/task-automation/demo/`.
+- [x] Compilar TypeScript en modo estricto y ejecutar las pruebas: 9/9 aprobadas.
+- [x] Servir la demo localmente y comprobar que la página y módulos responden.
+- [x] Incorporar los 37 criterios generales y verificarlos contra la implementación.
+- [x] Mantener los cambios sin commit, push ni merge según la solicitud actual.
 
 ## 5. Infraestructura de agentes completada
 
@@ -180,11 +183,7 @@ Se propone una arquitectura modular de integración de datos, análisis y agente
 
 ## 8. Próximo paso inmediato
 
-Ejecutar el flujo de validación definido en `AGENTS.md`, revisar los cambios pendientes, crear el commit final y actualizar la Pull Request existente.
-
-Una vez completadas las verificaciones, entregar el enlace de la Pull Request en el campus de 4Geeks Academy.
-.
-
+La auditoría de los 37 criterios está documentada en `specs/03-task-automation/spec.md`; TypeScript compila estrictamente y las 9 pruebas pasan. El trabajo permanece en `feature/domain-models`; no se ha creado commit, push ni merge.
 ## 9. Criterios de actualización
 
 Actualizar este documento cuando:
