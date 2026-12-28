@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrackFlow | Task Automation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root { color-scheme: light; font-family: "DM Sans", sans-serif; }
+      body { background-color: #f2f5f0; background-image: linear-gradient(rgba(40, 74, 59, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(40, 74, 59, .035) 1px, transparent 1px); background-size: 24px 24px; }
+      .mono { font-family: "IBM Plex Mono", monospace; }
+      select, input, button { font: inherit; }
+    </style>
+  </head>
+  <body class="min-h-screen text-[#17251e] antialiased">
+    <header class="border-b border-[#d6dfd7] bg-[#f8faf7]/90">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+        <a class="flex items-center gap-3" href="#" aria-label="TrackFlow task automation home">
+          <span class="grid h-9 w-9 place-items-center rounded-md bg-[#174b39] text-sm font-bold text-white">T</span>
+          <span class="text-sm font-bold tracking-[0.08em]">TRACKFLOW <span class="font-medium text-[#718078]">/ TECH</span></span>
+        </a>
+        <span class="mono rounded-sm border border-[#cad8ce] bg-white px-2.5 py-1 text-[11px] uppercase text-[#47705a]">Sample data</span>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-12">
+      <div class="mb-8 flex flex-wrap items-end justify-between gap-5 border-b border-[#d6dfd7] pb-6">
+        <div>
+          <p class="mono mb-2 text-xs uppercase text-[#bd573e]">Programming Fundamentals / Milestone 2</p>
+          <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Operations workbench</h1>
+        </div>
+        <p class="mono text-xs text-[#718078]">LOS ANGELES <span class="px-1 text-[#bd573e]">+</span> ZARAGOZA</p>
+      </div>
+
+      <section aria-labelledby="runner-title" class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+        <div>
+          <h2 id="runner-title" class="mb-4 text-lg font-semibold">Run an operation</h2>
+          <div class="space-y-5 border-t border-[#cad8ce] pt-5">
+            <div>
+              <label for="operation" class="mb-2 block text-sm font-medium">Operation</label>
+              <select id="operation" class="w-full rounded-sm border border-[#c7d2ca] bg-white px-3 py-3 text-sm outline-none focus:border-[#174b39] focus:ring-2 focus:ring-[#174b39]/15">
+                <option value="low-stock">Filter low stock</option>
+                <option value="warehouse">Filter by warehouse</option>
+                <option value="sort-stock">Sort by stock</option>
+                <option value="find-sku">Find product by SKU</option>
+                <option value="shipping-cost">Calculate shipping cost</option>
+                <option value="best-carrier">Select best carrier</option>
+                <option value="category-count">Count products by category</option>
+                <option value="inventory-value">Calculate inventory value</option>
+                <option value="shipment-status">Group shipments by status</option>
+                <option value="top-carriers">Find top carriers</option>
+                <option value="validate-product">Validate product</option>
+              </select>
+            </div>
+            <div id="parameters" class="grid gap-4 sm:grid-cols-2">
+              <div id="warehouse-field">
+                <label for="warehouse" class="mb-2 block text-sm font-medium">Warehouse</label>
+                <select id="warehouse" class="w-full rounded-sm border border-[#c7d2ca] bg-white px-3 py-3 text-sm outline-none focus:border-[#174b39]">
+                  <option>Los Angeles</option>
+                  <option>Zaragoza</option>
+                </select>
+              </div>
+              <div id="sku-field">
+                <label for="sku" class="mb-2 block text-sm font-medium">Product SKU</label>
+                <input id="sku" value="LAPTOP-DELL-15" class="mono w-full rounded-sm border border-[#c7d2ca] bg-white px-3 py-3 text-sm outline-none focus:border-[#174b39]" />
+              </div>
+            </div>
+            <button id="run-operation" class="inline-flex items-center gap-2 rounded-sm bg-[#174b39] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#103b2d] focus:outline-none focus:ring-2 focus:ring-[#174b39] focus:ring-offset-2">
+              Run operation <span aria-hidden="true">&#8594;</span>
+            </button>
+            <p id="run-status" class="mono text-xs text-[#718078]" role="status" aria-live="polite">Ready</p>
+          </div>
+        </div>
+
+        <div class="min-w-0">
+          <div class="mb-4 flex items-center justify-between gap-3">
+            <h2 class="text-lg font-semibold">Result</h2>
+            <span id="result-count" class="mono text-xs text-[#718078]">Waiting</span>
+          </div>
+          <pre id="result" class="mono min-h-72 overflow-auto border border-[#cad8ce] bg-[#17251e] p-5 text-xs leading-6 text-[#e2eee5] sm:text-sm" aria-live="polite">Choose an operation and run it.</pre>
+        </div>
+      </section>
+
+      <footer class="mt-12 flex flex-wrap justify-between gap-2 border-t border-[#d6dfd7] pt-4 mono text-[11px] uppercase text-[#718078]">
+        <span>TrackFlow Tech / Local exercise demo</span>
+        <span>Official briefing sample records</span>
+      </footer>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
