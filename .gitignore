@@ -1,0 +1,6 @@
+/scripts/incidents-input/
+/scripts/results.csv
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
